@@ -1,0 +1,201 @@
+device,time_local,power_w,power_kw,energy_wh,energy_kwh,has_incomplete_input,is_low_coverage_day,resolution,date,month_str,weekday,weekday_str,day_type,season,season_nr
+Compressor,2025-02-03 23:00:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-03,Feb,0,Mon,Workday,Winter,1
+Compressor,2025-02-03 23:30:00,,,,,True,False,30min,2025-02-03,Feb,0,Mon,Workday,Winter,1
+Compressor,2025-02-04 00:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 00:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 01:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 01:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 02:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 02:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 03:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 03:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 04:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 04:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 05:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 05:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 06:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 06:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 07:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 07:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 08:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 08:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 09:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 09:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 10:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 10:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 11:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 11:30:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 12:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 12:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 13:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 13:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 14:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 14:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 15:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 15:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 16:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 16:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 17:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 17:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 18:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 18:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 19:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 19:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 20:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 20:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 21:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 21:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 22:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 22:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 23:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-04 23:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-03 23:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-03,Feb,0,Mon,Workday,Winter,1
+EV charger,2025-02-03 23:30:00,,,,,True,False,30min,2025-02-03,Feb,0,Mon,Workday,Winter,1
+EV charger,2025-02-04 00:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 00:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 01:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 01:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 02:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 02:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 03:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 03:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 04:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 04:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 05:00:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 05:30:00,4800.0,4.8,2400.0,2.4,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 06:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 06:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 07:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 07:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 08:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 08:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 09:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 09:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 10:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 10:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 11:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 11:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 12:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 12:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 13:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 13:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 14:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 14:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 15:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 15:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 16:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 16:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 17:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 17:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 18:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 18:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 19:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 19:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 20:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 20:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 21:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 21:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 22:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 22:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 23:00:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-04 23:30:00,0.0,0.0,0.0,0.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-03 23:00:00,2400.0,2.4,1200.0,1.2,False,False,30min,2025-02-03,Feb,0,Mon,Workday,Winter,1
+Heat pump,2025-02-03 23:30:00,,,,,True,False,30min,2025-02-03,Feb,0,Mon,Workday,Winter,1
+Heat pump,2025-02-04 00:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 00:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 01:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 01:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 02:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 02:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 03:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 03:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 04:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 04:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 05:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 05:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 06:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 06:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 07:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 07:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 08:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 08:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 09:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 09:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 10:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 10:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 11:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 11:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 12:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 12:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 13:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 13:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 14:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 14:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 15:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 15:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 16:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 16:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 17:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 17:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 18:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 18:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 19:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 19:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 20:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 20:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 21:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 21:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 22:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 22:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 23:00:00,1200.0,1.2,600.0,0.6,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-04 23:30:00,3600.0,3.6,1800.0,1.8,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-03 23:00:00,21600.0,21.6,10800.0,10.8,False,True,30min,2025-02-03,Feb,0,Mon,Workday,Winter,1
+Site total,2025-02-03 23:30:00,,,,,True,False,30min,2025-02-03,Feb,0,Mon,Workday,Winter,1
+Site total,2025-02-04 00:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 00:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 01:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 01:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 02:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 02:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 03:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 03:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 04:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 04:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 05:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 05:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 06:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 06:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 07:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 07:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 08:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 08:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 09:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 09:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 10:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 10:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 11:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 11:30:00,12600.0,12.600000000000001,6300.0,6.3,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 12:00:00,15600.0,15.6,7800.0,7.800000000000001,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 12:30:00,15000.0,15.0,7500.0,7.5,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 13:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 13:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 14:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 14:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 15:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 15:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 16:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 16:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 17:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 17:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 18:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 18:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 19:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 19:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 20:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 20:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 21:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 21:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 22:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 22:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 23:00:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-04 23:30:00,12000.0,12.0,6000.0,6.0,False,False,30min,2025-02-04,Feb,1,Tue,Workday,Winter,1

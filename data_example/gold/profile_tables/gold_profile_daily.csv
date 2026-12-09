@@ -1,0 +1,17 @@
+device,season,day_type,weekday,weekday_str,avg_daily_energy_kwh,avg_daily_power_kw,n_intervals,devices_total_avg_daily_energy_kwh,device_share_of_devices_daily_pct
+Compressor,Winter,Workday,0,Mon,1.8,0.075,2,3.6,0.5
+EV charger,Winter,Workday,0,Mon,0.6,0.024999999999999998,2,3.6,0.16666666666666666
+Heat pump,Winter,Workday,0,Mon,1.2,0.049999999999999996,2,3.6,0.3333333333333333
+Site minus EV charger,Winter,Workday,0,Mon,10.200000000000001,0.42500000000000004,2,,
+Site minus all three devices,Winter,Workday,0,Mon,7.200000000000001,0.30000000000000004,2,,
+Site minus compressor,Winter,Workday,0,Mon,9.0,0.375,2,,
+Site minus heat pump,Winter,Workday,0,Mon,9.600000000000001,0.4000000000000001,2,,
+Site total,Winter,Workday,0,Mon,10.8,0.45,2,,
+Compressor,Winter,Workday,1,Tue,86.39999999999999,3.5999999999999996,96,172.79999999999998,0.5
+EV charger,Winter,Workday,1,Tue,28.799999999999997,1.2,96,172.79999999999998,0.16666666666666666
+Heat pump,Winter,Workday,1,Tue,57.6,2.4,96,172.79999999999998,0.33333333333333337
+Site minus EV charger,Winter,Workday,1,Tue,262.8,10.950000000000001,96,,
+Site minus all three devices,Winter,Workday,1,Tue,118.80000000000004,4.950000000000002,96,,
+Site minus compressor,Winter,Workday,1,Tue,205.20000000000005,8.550000000000002,96,,
+Site minus heat pump,Winter,Workday,1,Tue,234.00000000000003,9.750000000000002,96,,
+Site total,Winter,Workday,1,Tue,291.6,12.15,96,,

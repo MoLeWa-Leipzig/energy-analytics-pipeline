@@ -1,0 +1,13 @@
+device,shift,day_type,avg_power_w,avg_power_kw,avg_energy_wh,avg_energy_kwh,sample_days,sample_coverage_ratio
+Compressor,Early shift,Workday,3000.0,3.0,24000.0,24.0,1,1.0
+Compressor,Late shift,Workday,4800.0,4.8,38400.0,38.4,1,1.0
+Compressor,Night shift,Workday,3035.294117647059,3.035294117647059,12900.0,12.9,2,0.53125
+EV charger,Early shift,Workday,0.0,0.0,0.0,0.0,1,1.0
+EV charger,Late shift,Workday,0.0,0.0,0.0,0.0,1,1.0
+EV charger,Night shift,Workday,3458.823529411765,3.458823529411765,14700.0,14.7,2,0.53125
+Heat pump,Early shift,Workday,2400.0,2.4,19200.0,19.2,1,1.0
+Heat pump,Late shift,Workday,2400.0,2.4,19200.0,19.2,1,1.0
+Heat pump,Night shift,Workday,2400.0,2.4,10200.0,10.2,2,0.53125
+Site total,Early shift,Workday,12450.0,12.45,99600.0,99.6,1,1.0
+Site total,Late shift,Workday,12000.0,12.0,96000.0,96.0,1,1.0
+Site total,Night shift,Workday,12564.70588235294,12.564705882352941,53400.0,53.4,2,0.53125

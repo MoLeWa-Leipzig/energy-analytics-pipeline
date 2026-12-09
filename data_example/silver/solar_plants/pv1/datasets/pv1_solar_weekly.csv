@@ -1,0 +1,2 @@
+time_local,power_w,power_kw,energy_wh,energy_kwh,has_incomplete_input,pv_coverage_ratio,time_utc
+2025-02-03,92.3076923076923,0.0923076923076923,2300.0,2.2999999999999976,True,0.14831349206349206,2025-02-02 23:00:00

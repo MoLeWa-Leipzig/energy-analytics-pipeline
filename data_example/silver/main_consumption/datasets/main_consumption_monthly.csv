@@ -1,0 +1,2 @@
+time_local,energy_kwh,total_consumption_kwh,imported_energy_kwh,solar_energy_kwh,exported_energy_kwh,self_consumed_solar_kwh,power_kw,total_consumption_power_kw,imported_power_kw,solar_power_kw,exported_power_kw,contains_low_coverage_day,time_utc
+2025-02-01,302.40000000000015,302.40000000000015,297.0,5.3999999999999995,0.0,5.399999999999999,12.342857142857143,12.342857142857143,12.122448979591837,0.2204081632653061,0.0,True,2025-01-31 23:00:00
