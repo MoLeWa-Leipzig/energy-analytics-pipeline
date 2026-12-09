@@ -1,0 +1,1865 @@
+device,weekday,weekday_str,day_type,interval_time,season,avg_power_w,avg_power_kw,avg_energy_wh,avg_energy_kwh,n_samples,resolution
+Compressor,0,Mon,Workday,23:15,Winter,3600.0,3.6,900.0,0.9,1,15min
+Compressor,0,Mon,Workday,23:30,Winter,3600.0,3.6,900.0,0.9,1,15min
+EV charger,0,Mon,Workday,23:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+EV charger,0,Mon,Workday,23:30,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,0,Mon,Workday,23:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Heat pump,0,Mon,Workday,23:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Site total,0,Mon,Workday,23:15,Winter,15600.0,15.6,3900.0,3.9,1,15min
+Site total,0,Mon,Workday,23:30,Winter,27600.0,27.6,6900.0,6.9,1,15min
+Compressor,1,Tue,Workday,00:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,00:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,00:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,01:00,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,01:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,01:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,01:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,02:00,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,02:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,02:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,02:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,03:00,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,03:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,03:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,03:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,04:00,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,04:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,04:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,04:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,05:00,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,05:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,05:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,05:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,06:00,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,06:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,06:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,06:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,07:00,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,07:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,07:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,07:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,08:00,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,08:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,08:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,08:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,09:00,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,09:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,09:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,09:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,10:00,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,10:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,10:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,10:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,11:00,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,11:15,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,11:30,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,11:45,Winter,2400.0,2.4,600.0,0.6,1,15min
+Compressor,1,Tue,Workday,12:00,Winter,3200.0,3.2,800.0,0.8,1,15min
+Compressor,1,Tue,Workday,12:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,12:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,12:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,13:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,13:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,13:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,13:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,14:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,14:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,14:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,14:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,15:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,15:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,15:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,15:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,16:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,16:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,16:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,16:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,17:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,17:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,17:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,17:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,18:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,18:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,18:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,18:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,19:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,19:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,19:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,19:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,20:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,20:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,20:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,20:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,21:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,21:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,21:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,21:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,22:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,22:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,22:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,22:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,23:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,23:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,23:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+Compressor,1,Tue,Workday,23:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,00:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,00:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,00:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,01:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,01:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,01:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,01:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,02:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,02:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,02:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,02:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,03:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,03:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,03:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,03:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,04:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,04:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,04:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,04:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,05:00,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,05:15,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,05:30,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,05:45,Winter,4800.0,4.8,1200.0,1.2,1,15min
+EV charger,1,Tue,Workday,06:00,Winter,3200.0,3.2,800.0,0.8,1,15min
+EV charger,1,Tue,Workday,06:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,06:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,06:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,07:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,07:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,07:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,07:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,08:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,08:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,08:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,08:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,09:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,09:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,09:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,09:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,10:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,10:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,10:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,10:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,11:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,11:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,11:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,11:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,12:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,12:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,12:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,12:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,13:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,13:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,13:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,13:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,14:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,14:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,14:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,14:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,15:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,15:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,15:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,15:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,16:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,16:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,16:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,16:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,17:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,17:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,17:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,17:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,18:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,18:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,18:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,18:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,19:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,19:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,19:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,19:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,20:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,20:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,20:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,20:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,21:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,21:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,21:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,21:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,22:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,22:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,22:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,22:45,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,23:00,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,23:15,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,23:30,Winter,0.0,0.0,0.0,0.0,1,15min
+EV charger,1,Tue,Workday,23:45,Winter,0.0,0.0,0.0,0.0,1,15min
+Heat pump,1,Tue,Workday,00:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,00:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,00:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,01:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,01:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,01:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,01:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,02:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,02:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,02:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,02:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,03:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,03:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,03:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,03:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,04:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,04:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,04:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,04:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,05:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,05:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,05:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,05:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,06:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,06:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,06:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,06:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,07:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,07:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,07:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,07:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,08:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,08:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,08:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,08:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,09:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,09:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,09:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,09:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,10:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,10:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,10:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,10:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,11:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,11:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,11:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,11:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,12:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,12:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,12:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,12:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,13:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,13:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,13:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,13:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,14:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,14:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,14:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,14:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,15:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,15:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,15:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,15:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,16:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,16:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,16:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,16:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,17:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,17:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,17:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,17:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,18:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,18:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,18:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,18:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,19:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,19:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,19:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,19:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,20:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,20:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,20:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,20:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,21:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,21:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,21:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,21:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,22:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,22:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,22:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,22:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Heat pump,1,Tue,Workday,23:00,Winter,2800.0,2.8,700.0,0.7,1,15min
+Heat pump,1,Tue,Workday,23:15,Winter,1200.0,1.2,300.0,0.3,1,15min
+Heat pump,1,Tue,Workday,23:30,Winter,2000.0,2.0,500.0,0.5,1,15min
+Heat pump,1,Tue,Workday,23:45,Winter,3600.0,3.6,900.0,0.9,1,15min
+Site total,1,Tue,Workday,00:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,00:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,00:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,01:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,01:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,01:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,01:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,02:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,02:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,02:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,02:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,03:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,03:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,03:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,03:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,04:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,04:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,04:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,04:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,05:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,05:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,05:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,05:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,06:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,06:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,06:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,06:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,07:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,07:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,07:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,07:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,08:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,08:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,08:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,08:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,09:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,09:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,09:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,09:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,10:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,10:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,10:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,10:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,11:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,11:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,11:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,11:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,12:00,Winter,13200.0,13.2,3300.0,3.3,1,15min
+Site total,1,Tue,Workday,12:15,Winter,15600.0,15.6,3900.0,3.9,1,15min
+Site total,1,Tue,Workday,12:30,Winter,15600.0,15.6,3900.0,3.9,1,15min
+Site total,1,Tue,Workday,12:45,Winter,15600.0,15.6,3900.0,3.9,1,15min
+Site total,1,Tue,Workday,13:00,Winter,14400.0,14.4,3600.0,3.6,1,15min
+Site total,1,Tue,Workday,13:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,13:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,13:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,14:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,14:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,14:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,14:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,15:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,15:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,15:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,15:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,16:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,16:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,16:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,16:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,17:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,17:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,17:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,17:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,18:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,18:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,18:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,18:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,19:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,19:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,19:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,19:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,20:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,20:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,20:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,20:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,21:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,21:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,21:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,21:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,22:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,22:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,22:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,22:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,23:00,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,23:15,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,23:30,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Site total,1,Tue,Workday,23:45,Winter,12000.0,12.0,3000.0,3.0,1,15min
+Compressor,0,Mon,Workday,23:00,Winter,3600.0,3.6,900.0,0.9,1,30min
+Compressor,0,Mon,Workday,23:30,Winter,3600.0,3.6,900.0,0.9,1,30min
+EV charger,0,Mon,Workday,23:00,Winter,1200.0,1.2,300.0,0.3,1,30min
+EV charger,0,Mon,Workday,23:30,Winter,1200.0,1.2,300.0,0.3,1,30min
+Heat pump,0,Mon,Workday,23:00,Winter,2400.0,2.4,600.0,0.6,1,30min
+Heat pump,0,Mon,Workday,23:30,Winter,2400.0,2.4,600.0,0.6,1,30min
+Site total,0,Mon,Workday,23:00,Winter,15600.0,15.6,3900.0,3.9,1,30min
+Site total,0,Mon,Workday,23:30,Winter,27600.0,27.6,6900.0,6.9,1,30min
+Compressor,1,Tue,Workday,00:00,Winter,2400.0,2.4,600.0,0.6,1,30min
+Compressor,1,Tue,Workday,00:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,01:00,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,01:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,02:00,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,02:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,03:00,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,03:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,04:00,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,04:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,05:00,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,05:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,06:00,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,06:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,07:00,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,07:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,08:00,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,08:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,09:00,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,09:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,10:00,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,10:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,11:00,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,11:30,Winter,2400.0,2.4,1200.0,1.2,1,30min
+Compressor,1,Tue,Workday,12:00,Winter,4000.0,4.0,2000.0,2.0,1,30min
+Compressor,1,Tue,Workday,12:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,13:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,13:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,14:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,14:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,15:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,15:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,16:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,16:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,17:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,17:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,18:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,18:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,19:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,19:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,20:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,20:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,21:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,21:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,22:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,22:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,23:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+Compressor,1,Tue,Workday,23:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,00:00,Winter,4800.0,4.8,1200.0,1.2,1,30min
+EV charger,1,Tue,Workday,00:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,01:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,01:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,02:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,02:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,03:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,03:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,04:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,04:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,05:00,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,05:30,Winter,4800.0,4.8,2400.0,2.4,1,30min
+EV charger,1,Tue,Workday,06:00,Winter,1600.0,1.6,800.0,0.8,1,30min
+EV charger,1,Tue,Workday,06:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,07:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,07:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,08:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,08:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,09:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,09:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,10:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,10:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,11:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,11:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,12:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,12:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,13:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,13:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,14:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,14:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,15:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,15:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,16:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,16:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,17:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,17:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,18:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,18:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,19:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,19:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,20:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,20:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,21:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,21:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,22:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,22:30,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,23:00,Winter,0.0,0.0,0.0,0.0,1,30min
+EV charger,1,Tue,Workday,23:30,Winter,0.0,0.0,0.0,0.0,1,30min
+Heat pump,1,Tue,Workday,00:00,Winter,1200.0,1.2,300.0,0.3,1,30min
+Heat pump,1,Tue,Workday,00:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,01:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,01:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,02:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,02:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,03:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,03:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,04:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,04:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,05:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,05:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,06:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,06:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,07:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,07:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,08:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,08:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,09:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,09:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,10:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,10:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,11:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,11:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,12:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,12:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,13:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,13:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,14:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,14:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,15:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,15:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,16:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,16:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,17:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,17:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,18:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,18:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,19:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,19:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,20:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,20:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,21:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,21:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,22:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,22:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Heat pump,1,Tue,Workday,23:00,Winter,2000.0,2.0,1000.0,1.0,1,30min
+Heat pump,1,Tue,Workday,23:30,Winter,2800.0,2.8,1400.0,1.4,1,30min
+Site total,1,Tue,Workday,00:00,Winter,12000.0,12.0,3000.0,3.0,1,30min
+Site total,1,Tue,Workday,00:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,01:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,01:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,02:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,02:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,03:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,03:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,04:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,04:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,05:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,05:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,06:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,06:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,07:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,07:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,08:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,08:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,09:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,09:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,10:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,10:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,11:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,11:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,12:00,Winter,14400.0,14.4,7200.0,7.2,1,30min
+Site total,1,Tue,Workday,12:30,Winter,15600.0,15.6,7800.0,7.8,1,30min
+Site total,1,Tue,Workday,13:00,Winter,13200.0,13.2,6600.0,6.6,1,30min
+Site total,1,Tue,Workday,13:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,14:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,14:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,15:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,15:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,16:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,16:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,17:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,17:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,18:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,18:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,19:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,19:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,20:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,20:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,21:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,21:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,22:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,22:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,23:00,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Site total,1,Tue,Workday,23:30,Winter,12000.0,12.0,6000.0,6.0,1,30min
+Compressor,0,Mon,Workday,23:05,Winter,3600.0,3.6,300.0,0.3,1,5min
+Compressor,0,Mon,Workday,23:10,Winter,3600.0,3.6,300.0,0.3,1,5min
+Compressor,0,Mon,Workday,23:15,Winter,3600.0,3.6,300.0,0.3,1,5min
+Compressor,0,Mon,Workday,23:20,Winter,3600.0,3.6,300.0,0.3,1,5min
+Compressor,0,Mon,Workday,23:25,Winter,3600.0,3.6,300.0,0.3,1,5min
+Compressor,0,Mon,Workday,23:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+EV charger,0,Mon,Workday,23:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+EV charger,0,Mon,Workday,23:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+EV charger,0,Mon,Workday,23:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+EV charger,0,Mon,Workday,23:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+EV charger,0,Mon,Workday,23:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+EV charger,0,Mon,Workday,23:30,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,0,Mon,Workday,23:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Heat pump,0,Mon,Workday,23:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Heat pump,0,Mon,Workday,23:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Heat pump,0,Mon,Workday,23:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Heat pump,0,Mon,Workday,23:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Heat pump,0,Mon,Workday,23:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Site total,0,Mon,Workday,23:05,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,0,Mon,Workday,23:10,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,0,Mon,Workday,23:15,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,0,Mon,Workday,23:20,Winter,27600.0,27.6,2300.0,2.3,1,5min
+Site total,0,Mon,Workday,23:25,Winter,27600.0,27.6,2300.0,2.3,1,5min
+Site total,0,Mon,Workday,23:30,Winter,27600.0,27.6,2300.0,2.3,1,5min
+Compressor,1,Tue,Workday,00:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,00:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,00:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,00:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,00:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,00:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,00:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,00:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,00:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,00:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,00:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,00:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,01:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,02:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,03:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,04:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,05:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,06:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,07:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,08:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,09:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,10:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:00,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:05,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:10,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:15,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:20,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:25,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:30,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:35,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:40,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:45,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:50,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,11:55,Winter,2400.0,2.4,200.0,0.2,1,5min
+Compressor,1,Tue,Workday,12:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,12:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,12:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,12:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,12:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,12:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,12:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,12:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,12:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,12:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,12:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,12:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,13:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,14:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,15:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,16:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,17:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,18:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,19:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,20:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,21:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,22:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+Compressor,1,Tue,Workday,23:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,00:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,01:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,02:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,03:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,04:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:00,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:05,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:10,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:15,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:20,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:25,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:30,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:35,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:40,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:45,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:50,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,05:55,Winter,4800.0,4.8,400.0,0.4,1,5min
+EV charger,1,Tue,Workday,06:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,06:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,06:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,06:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,06:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,06:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,06:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,06:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,06:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,06:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,06:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,06:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,07:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,08:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,09:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,10:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,11:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,12:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,13:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,14:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,15:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,16:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,17:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,18:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,19:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,20:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,21:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,22:55,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:00,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:05,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:10,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:15,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:20,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:25,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:30,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:35,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:40,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:45,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:50,Winter,0.0,0.0,0.0,0.0,1,5min
+EV charger,1,Tue,Workday,23:55,Winter,0.0,0.0,0.0,0.0,1,5min
+Heat pump,1,Tue,Workday,00:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,00:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,00:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,00:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,00:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,00:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,00:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,00:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,00:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,00:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,00:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,00:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,01:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,01:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,01:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,01:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,01:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,01:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,01:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,01:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,01:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,01:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,01:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,01:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,02:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,02:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,02:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,02:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,02:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,02:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,02:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,02:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,02:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,02:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,02:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,02:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,03:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,03:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,03:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,03:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,03:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,03:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,03:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,03:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,03:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,03:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,03:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,03:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,04:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,04:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,04:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,04:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,04:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,04:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,04:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,04:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,04:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,04:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,04:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,04:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,05:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,05:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,05:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,05:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,05:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,05:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,05:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,05:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,05:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,05:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,05:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,05:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,06:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,06:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,06:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,06:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,06:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,06:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,06:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,06:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,06:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,06:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,06:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,06:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,07:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,07:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,07:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,07:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,07:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,07:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,07:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,07:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,07:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,07:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,07:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,07:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,08:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,08:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,08:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,08:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,08:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,08:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,08:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,08:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,08:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,08:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,08:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,08:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,09:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,09:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,09:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,09:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,09:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,09:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,09:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,09:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,09:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,09:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,09:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,09:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,10:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,10:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,10:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,10:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,10:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,10:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,10:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,10:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,10:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,10:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,10:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,10:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,11:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,11:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,11:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,11:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,11:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,11:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,11:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,11:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,11:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,11:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,11:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,11:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,12:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,12:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,12:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,12:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,12:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,12:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,12:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,12:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,12:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,12:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,12:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,12:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,13:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,13:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,13:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,13:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,13:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,13:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,13:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,13:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,13:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,13:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,13:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,13:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,14:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,14:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,14:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,14:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,14:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,14:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,14:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,14:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,14:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,14:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,14:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,14:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,15:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,15:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,15:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,15:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,15:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,15:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,15:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,15:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,15:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,15:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,15:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,15:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,16:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,16:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,16:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,16:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,16:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,16:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,16:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,16:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,16:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,16:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,16:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,16:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,17:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,17:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,17:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,17:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,17:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,17:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,17:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,17:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,17:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,17:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,17:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,17:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,18:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,18:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,18:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,18:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,18:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,18:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,18:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,18:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,18:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,18:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,18:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,18:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,19:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,19:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,19:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,19:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,19:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,19:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,19:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,19:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,19:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,19:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,19:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,19:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,20:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,20:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,20:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,20:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,20:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,20:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,20:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,20:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,20:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,20:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,20:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,20:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,21:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,21:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,21:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,21:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,21:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,21:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,21:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,21:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,21:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,21:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,21:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,21:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,22:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,22:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,22:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,22:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,22:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,22:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,22:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,22:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,22:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,22:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,22:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,22:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,23:00,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,23:05,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,23:10,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,23:15,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,23:20,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,23:25,Winter,1200.0,1.2,100.0,0.1,1,5min
+Heat pump,1,Tue,Workday,23:30,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,23:35,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,23:40,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,23:45,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,23:50,Winter,3600.0,3.6,300.0,0.3,1,5min
+Heat pump,1,Tue,Workday,23:55,Winter,3600.0,3.6,300.0,0.3,1,5min
+Site total,1,Tue,Workday,00:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,00:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,00:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,00:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,00:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,00:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,00:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,00:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,00:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,00:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,00:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,00:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,01:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,02:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,03:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,04:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,05:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,06:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,07:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,08:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,09:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,10:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,11:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,12:00,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,12:05,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,12:10,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,12:15,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,12:20,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,12:25,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,12:30,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,12:35,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,12:40,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,12:45,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,12:50,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,12:55,Winter,15600.0,15.6,1300.0,1.3,1,5min
+Site total,1,Tue,Workday,13:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,13:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,13:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,13:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,13:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,13:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,13:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,13:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,13:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,13:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,13:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,13:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,14:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,15:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,16:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,17:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,18:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,19:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,20:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,21:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,22:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:00,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:05,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:10,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:15,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:20,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:25,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:30,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:35,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:40,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:45,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:50,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Site total,1,Tue,Workday,23:55,Winter,12000.0,12.0,1000.0,1.0,1,5min
+Compressor,0,Mon,Workday,23:00,Winter,3600.0,3.6,1800.0,1.8,1,hourly
+EV charger,0,Mon,Workday,23:00,Winter,1200.0,1.2,600.0,0.6,1,hourly
+Heat pump,0,Mon,Workday,23:00,Winter,2400.0,2.4,1200.0,1.2,1,hourly
+Site total,0,Mon,Workday,23:00,Winter,21600.0,21.6,10800.0,10.8,1,hourly
+Compressor,1,Tue,Workday,00:00,Winter,2400.0,2.4,1800.0,1.8,1,hourly
+Compressor,1,Tue,Workday,01:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Compressor,1,Tue,Workday,02:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Compressor,1,Tue,Workday,03:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Compressor,1,Tue,Workday,04:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Compressor,1,Tue,Workday,05:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Compressor,1,Tue,Workday,06:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Compressor,1,Tue,Workday,07:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Compressor,1,Tue,Workday,08:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Compressor,1,Tue,Workday,09:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Compressor,1,Tue,Workday,10:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Compressor,1,Tue,Workday,11:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Compressor,1,Tue,Workday,12:00,Winter,4400.0,4.4,4400.0,4.4,1,hourly
+Compressor,1,Tue,Workday,13:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+Compressor,1,Tue,Workday,14:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+Compressor,1,Tue,Workday,15:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+Compressor,1,Tue,Workday,16:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+Compressor,1,Tue,Workday,17:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+Compressor,1,Tue,Workday,18:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+Compressor,1,Tue,Workday,19:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+Compressor,1,Tue,Workday,20:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+Compressor,1,Tue,Workday,21:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+Compressor,1,Tue,Workday,22:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+Compressor,1,Tue,Workday,23:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+EV charger,1,Tue,Workday,00:00,Winter,4800.0,4.8,3600.0,3.6,1,hourly
+EV charger,1,Tue,Workday,01:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+EV charger,1,Tue,Workday,02:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+EV charger,1,Tue,Workday,03:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+EV charger,1,Tue,Workday,04:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+EV charger,1,Tue,Workday,05:00,Winter,4800.0,4.8,4800.0,4.8,1,hourly
+EV charger,1,Tue,Workday,06:00,Winter,800.0,0.8,800.0,0.8,1,hourly
+EV charger,1,Tue,Workday,07:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,08:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,09:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,10:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,11:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,12:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,13:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,14:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,15:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,16:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,17:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,18:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,19:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,20:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,21:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,22:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+EV charger,1,Tue,Workday,23:00,Winter,0.0,0.0,0.0,0.0,1,hourly
+Heat pump,1,Tue,Workday,00:00,Winter,2266.6666666666665,2.2666666666666666,1700.0,1.7,1,hourly
+Heat pump,1,Tue,Workday,01:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,02:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,03:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,04:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,05:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,06:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,07:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,08:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,09:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,10:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,11:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,12:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,13:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,14:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,15:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,16:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,17:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,18:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,19:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,20:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,21:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,22:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Heat pump,1,Tue,Workday,23:00,Winter,2400.0,2.4,2400.0,2.4,1,hourly
+Site total,1,Tue,Workday,00:00,Winter,12000.0,12.0,9000.0,9.0,1,hourly
+Site total,1,Tue,Workday,01:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,02:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,03:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,04:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,05:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,06:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,07:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,08:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,09:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,10:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,11:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,12:00,Winter,15000.0,15.0,15000.0,15.0,1,hourly
+Site total,1,Tue,Workday,13:00,Winter,12600.0,12.6,12600.0,12.6,1,hourly
+Site total,1,Tue,Workday,14:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,15:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,16:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,17:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,18:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,19:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,20:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,21:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,22:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly
+Site total,1,Tue,Workday,23:00,Winter,12000.0,12.0,12000.0,12.0,1,hourly

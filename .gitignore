@@ -1,0 +1,22 @@
+# Local data and generated outputs
+/data/
+/data_example_new
+/powerbi/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+src/silver_transformations/solar_plants/plant_config.env
+
+# Python environment, build metadata and caches
+/.venv/
+*.egg-info/
+__pycache__/
+*.pyc
+.ruff_cache/
+
+# Editor and macOS files
+/.idea
+/.history/
+.DS_Store

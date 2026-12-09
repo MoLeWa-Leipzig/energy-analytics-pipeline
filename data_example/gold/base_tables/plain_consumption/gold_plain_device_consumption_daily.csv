@@ -1,0 +1,13 @@
+device,time_local,power_w,power_kw,energy_wh,energy_kwh,has_incomplete_input,is_low_coverage_day,resolution,date,month_str,weekday,weekday_str,day_type,season,season_nr
+Compressor,2025-02-03,3600.0,3.6,1800.0,1.8,True,False,daily,2025-02-03,Feb,0,Mon,Workday,Winter,1
+Compressor,2025-02-04,3583.3333333333335,3.5833333333333335,85600.0,85.6,True,False,daily,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Compressor,2025-02-05,4800.0,4.8,800.0,0.8,True,False,daily,2025-02-05,Feb,2,Wed,Workday,Winter,1
+EV charger,2025-02-03,1200.0,1.2,600.0,0.6,True,False,daily,2025-02-03,Feb,0,Mon,Workday,Winter,1
+EV charger,2025-02-04,1233.3333333333333,1.2333333333333332,28800.0,28.799999999999997,True,False,daily,2025-02-04,Feb,1,Tue,Workday,Winter,1
+EV charger,2025-02-05,0.0,0.0,0.0,0.0,True,False,daily,2025-02-05,Feb,2,Wed,Workday,Winter,1
+Heat pump,2025-02-03,2400.0,2.4,1200.0,1.2,True,False,daily,2025-02-03,Feb,0,Mon,Workday,Winter,1
+Heat pump,2025-02-04,2383.3333333333335,2.3833333333333333,57000.0,57.00000000000001,True,False,daily,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Heat pump,2025-02-05,3600.0,3.6,600.0,0.6,True,False,daily,2025-02-05,Feb,2,Wed,Workday,Winter,1
+Site total,2025-02-03,21600.0,21.6,10800.0,10.8,True,True,daily,2025-02-03,Feb,0,Mon,Workday,Winter,1
+Site total,2025-02-04,12150.0,12.15,289600.0,289.6,True,False,daily,2025-02-04,Feb,1,Tue,Workday,Winter,1
+Site total,2025-02-05,12000.0,12.0,2000.0,2.0,True,False,daily,2025-02-05,Feb,2,Wed,Workday,Winter,1

@@ -1,0 +1,3 @@
+event_id,device,start_time,end_time,duration_min,energy_kwh,pv_alignment_kwh,has_missing_pv_data,avg_power_kw
+ev_charger_20250203T230500,EV charger,2025-02-03 23:05:00,2025-02-03 23:30:00,30,0.6000000000000001,0.6,False,1.2
+ev_charger_20250204T000000,EV charger,2025-02-04 00:00:00,2025-02-04 05:55:00,360,28.8,0.0,False,4.8

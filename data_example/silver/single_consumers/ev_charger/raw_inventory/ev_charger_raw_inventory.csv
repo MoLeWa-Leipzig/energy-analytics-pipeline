@@ -1,0 +1,2 @@
+rows,total_watt_non_null,total_watt_ratio,total_watt_first_valid_row,total_kwh_non_null,total_kwh_ratio,total_kwh_first_valid_row,phase_watt_triplet_rows,phase_watt_triplet_ratio,phase_kwh_triplet_rows,phase_kwh_triplet_ratio,phase_triplet_any_rows,phase_triplet_any_ratio,partial_phase_watt_rows,partial_phase_kwh_rows,err_watt_total_zero_phase_nonzero,err_kwh_total_zero_phase_nonzero,most_present_type,presence_ranking,source_file
+2940,2940,1.0,0,0,0.0,,0,0.0,0,0.0,0,0.0,2940,0,0,0,total_watt,"[('total_watt', 2940), ('total_kwh', 0), ('phase_triplet', 0)]",invented.csv

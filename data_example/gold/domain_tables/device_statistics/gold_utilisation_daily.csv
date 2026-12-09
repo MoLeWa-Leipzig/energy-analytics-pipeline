@@ -1,0 +1,7 @@
+date,device,active_minutes,inactive_minutes,utilisation_rate,utilisation_rate_full_day,expected_slots,active_slots,inactive_slots,threshold_kw,power_coverage_ratio,season,day_type,weekday,weekday_str
+2025-02-03,Compressor,30,0,1.0,0.020833333333333332,288,6,0,0.72,0.020833333333333332,Winter,Workday,0,Mon
+2025-02-03,EV charger,30,0,1.0,0.020833333333333332,288,6,0,0.72,0.020833333333333332,Winter,Workday,0,Mon
+2025-02-03,Heat pump,30,0,1.0,0.020833333333333332,288,6,0,0.54,0.020833333333333332,Winter,Workday,0,Mon
+2025-02-04,Compressor,1440,0,1.0,1.0,288,288,0,0.72,1.0,Winter,Workday,1,Tue
+2025-02-04,EV charger,360,1080,0.25,0.25,288,72,216,0.72,1.0,Winter,Workday,1,Tue
+2025-02-04,Heat pump,1440,0,1.0,1.0,288,288,0,0.54,1.0,Winter,Workday,1,Tue

@@ -1,0 +1,488 @@
+time_local,device,device_kw_avg,total_kw_avg,peak_level,is_max_peak,date,weekday,weekday_str,day_type,season,has_incomplete_total_input
+2025-02-03 23:15:00,EV charger,1.2,15.6,High,False,2025-02-03,0,Mon,Workday,Winter,False
+2025-02-03 23:15:00,Compressor,3.6,15.6,High,False,2025-02-03,0,Mon,Workday,Winter,False
+2025-02-03 23:15:00,Site total,15.6,15.6,High,False,2025-02-03,0,Mon,Workday,Winter,False
+2025-02-03 23:15:00,Heat pump,2.4,15.6,High,False,2025-02-03,0,Mon,Workday,Winter,False
+2025-02-03 23:15:00,Solar PV,3.6,15.6,High,False,2025-02-03,0,Mon,Workday,Winter,False
+2025-02-03 23:30:00,EV charger,1.2,27.600000000000005,Very high,True,2025-02-03,0,Mon,Workday,Winter,False
+2025-02-03 23:30:00,Compressor,3.6,27.600000000000005,Very high,True,2025-02-03,0,Mon,Workday,Winter,False
+2025-02-03 23:30:00,Heat pump,2.4,27.600000000000005,Very high,True,2025-02-03,0,Mon,Workday,Winter,False
+2025-02-03 23:30:00,Site total,27.600000000000005,27.600000000000005,Very high,True,2025-02-03,0,Mon,Workday,Winter,False
+2025-02-03 23:30:00,Solar PV,3.6,27.600000000000005,Very high,True,2025-02-03,0,Mon,Workday,Winter,False
+2025-02-04 00:00:00,Solar PV,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,True
+2025-02-04 00:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:15:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:30:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:45:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 00:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:00:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:00:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:15:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:30:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:45:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 01:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:00:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:00:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:15:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:30:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:45:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 02:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:00:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:00:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:15:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:30:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:45:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 03:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:00:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:00:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:15:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:30:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:45:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 04:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:00:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:00:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:15:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:30:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:45:00,EV charger,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 05:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:00:00,EV charger,3.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:00:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 06:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:00:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 07:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:00:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 08:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:00:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 09:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:00:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 10:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:00:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:15:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:30:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:45:00,Compressor,2.4,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 11:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:00:00,EV charger,0.0,13.2,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:00:00,Site total,13.200000000000001,13.2,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:00:00,Heat pump,2.8,13.2,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:00:00,Compressor,3.2,13.2,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:00:00,Solar PV,1.2,13.2,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:15:00,Compressor,4.8,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:15:00,Site total,15.6,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:15:00,EV charger,0.0,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:15:00,Heat pump,1.2,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:15:00,Solar PV,3.6,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:30:00,Site total,15.6,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:30:00,Compressor,4.8,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:30:00,EV charger,0.0,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:30:00,Heat pump,2.0,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:30:00,Solar PV,3.6,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:45:00,Site total,15.6,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:45:00,Compressor,4.8,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:45:00,EV charger,0.0,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:45:00,Heat pump,3.6,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 12:45:00,Solar PV,3.6,15.6,High,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:00:00,Site total,14.4,14.4,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:00:00,Compressor,4.8,14.4,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:00:00,EV charger,0.0,14.4,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:00:00,Heat pump,2.8,14.4,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:00:00,Solar PV,2.4,14.4,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:15:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:30:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:45:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 13:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:00:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:15:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:30:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:45:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 14:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:00:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:15:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:30:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:45:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 15:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:00:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:15:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:30:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:45:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 16:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:00:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:15:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:30:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:45:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 17:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:00:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:15:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:30:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:45:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 18:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:00:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:15:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:30:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:45:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 19:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:00:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:15:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:30:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:45:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 20:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:00:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:15:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:30:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:45:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 21:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:00:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:15:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:30:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:45:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 22:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:00:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:00:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:00:00,Heat pump,2.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:00:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:15:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:15:00,Heat pump,1.2,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:15:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:15:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:15:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:30:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:30:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:30:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:30:00,Heat pump,2.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:30:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:45:00,Compressor,4.8,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:45:00,Site total,12.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:45:00,Heat pump,3.6,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:45:00,EV charger,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-04 23:45:00,Solar PV,0.0,12.0,Elevated,False,2025-02-04,1,Tue,Workday,Winter,False
+2025-02-05 00:00:00,Solar PV,0.0,12.0,Elevated,False,2025-02-05,2,Wed,Workday,Winter,True

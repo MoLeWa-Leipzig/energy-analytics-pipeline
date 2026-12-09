@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "energy-data-pipeline"
+version = "1.0"
+description = "Local energy-data transformation pipelines for silver and gold reporting tables."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "openpyxl>=3.1",
+    "pandas>=2.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.9",
+]
+parquet = [
+    "pyarrow>=14.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.format]
+quote-style = "single"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = [
+    "E501",
+]
+
+[tool.ruff.lint.pyupgrade]
+# Keep annotations resolvable at runtime on supported Python 3.9.
+keep-runtime-typing = true
+
+[tool.ruff.lint.isort]
+# Application modules and test helpers are owned by this repository.
+known-first-party = ["src", "support"]
